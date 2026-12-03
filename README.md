@@ -13,15 +13,9 @@ Can a short burst of new sessions leave a vLLM server with a cold prefix cache a
 #### Open source
 
 **[llm-d](https://github.com/llm-d/llm-d)** (CNCF Sandbox): distributed LLM inference on Kubernetes.
-Contributor to **[llm-d-router](https://github.com/llm-d/llm-d-router)**, the component that picks a model-server pod for each request.
-[All my PRs](https://github.com/llm-d/llm-d-router/pulls?q=is%3Apr+author%3Achalshik)
-
-- Request-path correctness: stream completion in the P/D coordinator ([#4453](https://github.com/llm-d/llm-d-router/pull/4453)), flow-control state cleanup ([#4437](https://github.com/llm-d/llm-d-router/pull/4437))
-- Metrics accuracy: KV cache gauge precision ([#4446](https://github.com/llm-d/llm-d-router/pull/4446)), GPU telemetry sample matching ([#4444](https://github.com/llm-d/llm-d-router/pull/4444))
-- Hot-path performance: KV cache lookup tracing ([#4447](https://github.com/llm-d/llm-d-router/pull/4447))
-- CI: fixed a race in the merge-queue automation that kept approved PRs from merging ([#4514](https://github.com/llm-d/llm-d-router/pull/4514))
+I'm part of **[SIG Router](https://github.com/llm-d/llm-d/blob/main/SIGS.md#sig-router-formerly-inference-scheduler)**, where I own work on **[llm-d-router](https://github.com/llm-d/llm-d-router)**, the component that picks a model-server pod for each request.
+[My PRs](https://github.com/llm-d/llm-d-router/pulls?q=is%3Apr+author%3Achalshik)
 
 #### Projects
 
 - **[pretending-vllm](https://github.com/chalshik/pretending-vllm)**: a vLLM imitation with mocked GPU and model serving, for running locally
-- **[Cairn](https://github.com/chalshik/Cairn)**: an MCP server that turns careers pages into structured job data
