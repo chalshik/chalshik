@@ -6,15 +6,16 @@ I work on LLM inference infrastructure: routing, KV cache, and serving on Kubern
 
 #### Research
 
-**Open-Loop Turn Release Can Miss Prefix-Cache Collapse: A vLLM Case Study**
+**Short Prompts, Still Trapped: Prefix-Cache Collapse in vLLM and How a Load Drop Ends It**
 Can a short burst of new sessions leave a vLLM server with a cold prefix cache and a backlog after load returns to normal? A study with pre-specified tests on one RTX 3090.
-[code](https://github.com/chalshik/aftershock) · [data](https://doi.org/10.5281/zenodo.24478010) · paper (preprint soon)
+[preprint](https://doi.org/10.5281/zenodo.24752320) · [code](https://github.com/chalshik/aftershock) · [data](https://doi.org/10.5281/zenodo.24478010)
 
 #### Open source
 
 **[llm-d](https://github.com/llm-d/llm-d)** (CNCF Sandbox): distributed LLM inference on Kubernetes.
-I'm part of **[SIG Router](https://github.com/llm-d/llm-d/blob/main/SIGS.md#sig-router-formerly-inference-scheduler)**, where I own work on **[llm-d-router](https://github.com/llm-d/llm-d-router)**, the component that picks a model-server pod for each request.
-[My PRs](https://github.com/llm-d/llm-d-router/pulls?q=is%3Apr+author%3Achalshik)
+I contribute to **[llm-d-router](https://github.com/llm-d/llm-d-router)**, the component that picks a model-server pod for each request, and take part in **[SIG Router](https://github.com/llm-d/llm-d/blob/main/SIGS.md#sig-router-formerly-inference-scheduler)**.
+I work on the disaggregated-serving coordinator and sidecar (prefill/decode handoff, NIXL and SGLang transfer paths), the endpoint picker, flow control, and KV-cache indexing, and I review pull requests in those areas.
+[My PRs](https://github.com/llm-d/llm-d-router/pulls?q=is%3Apr+author%3Achalshik) · [My reviews](https://github.com/llm-d/llm-d-router/pulls?q=is%3Apr+reviewed-by%3Achalshik+-author%3Achalshik)
 
 #### Projects
 
