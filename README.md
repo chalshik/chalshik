@@ -6,9 +6,9 @@ I work on LLM inference infrastructure: routing, KV cache, and serving on Kubern
 
 #### Research
 
-**Short Prompts, Still Trapped: Prefix-Cache Collapse in vLLM and How a Load Drop Ends It**
+**Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in vLLM**
 Can a short burst of new sessions leave a vLLM server with a cold prefix cache and a backlog after load returns to normal? A study with pre-specified tests on one RTX 3090.
-[preprint](https://doi.org/10.5281/zenodo.24752320) · [code](https://github.com/chalshik/aftershock) · [data](https://doi.org/10.5281/zenodo.24478010)
+[paper](https://arxiv.org/abs/2612.37815) · [code](https://github.com/chalshik/aftershock) · [data](https://doi.org/10.5281/zenodo.24478010)
 
 #### Open source
 
